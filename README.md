@@ -17,3 +17,19 @@ Current video formats (MP4, MKV) usually deliver a mixed audio stream. My idea i
 
 ## Date of Creation
 **May 1, 2026**
+# Proposed Industry Standard for Content Creators and Film Studios
+## RU: Предложение по стандарту для производителей контента
+Ключевым элементом экосистемы Smart Audio Layers является изменение процесса финального монтажа. Мы предлагаем студиям отказаться от сведения (downmix) диалогов и музыки в одну дорожку.
+### Требования к мастер-копии:
+1. Аудио-контейнер должен содержать минимум два независимых потока.
+2. Поток "DIALOGUE" (только голос, без посторонних шумов).
+3. Поток "SCORE/SFX" (музыка и эффекты).
+Это позволит нашему плееру предоставлять пользователю доступ к управлению каждым слоем без потери качества и без использования сложных алгоритмов разделения на стороне клиента.
+---
+## EN: Proposed Standard for Content Creators
+The core of the Smart Audio Layers ecosystem is the shift in the final editing process. We propose that studios stop downmixing dialogues and music into a single track.
+### Master Copy Requirements:
+1. The audio container must feature at least two independent streams.
+2. "DIALOGUE" stream (vocals only, no background noise).
+3. "SCORE/SFX" stream (score and effects).
+This enables our player to provide the user with independent control over each layer without quality loss or the need for complex client-side separation algorithms.
